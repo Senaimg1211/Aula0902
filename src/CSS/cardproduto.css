@@ -1,0 +1,14 @@
+.containerCardProduto {
+  width: 250px;
+  border: 1px solid #ddd;
+  padding: 15px;
+  text-align: center;
+}
+
+.imagemCard {
+  width: 100%;
+}
+
+.botaoCard {
+  margin-top: 10px;
+}

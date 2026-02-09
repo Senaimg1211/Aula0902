@@ -1,0 +1,7 @@
+.section-card-container{
+    flex-wrap: wrap;
+    text-align: center;
+    justify-content: center;
+    gap: 20px;
+
+}
